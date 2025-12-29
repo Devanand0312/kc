@@ -1,0 +1,101 @@
+/* Logo Styling - Fixed Alignment */
+
+.logo-text-container {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.logo-swoosh {
+    flex-shrink: 0;
+    transition: all 0.3s ease;
+    display: block;
+}
+
+/* Navigation logo icon */
+.nav-logo .logo-swoosh {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+/* Footer logo icon */
+.footer-logo .logo-swoosh {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+/* Logo Text */
+.logo-text-main {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #d4af37;
+    letter-spacing: -0.5px;
+    white-space: nowrap;
+    display: inline-block;
+}
+
+.logo-text-tech {
+    color: #ff4444;
+    font-weight: 800;
+}
+
+/* Navigation logo */
+.nav-logo .logo-text-main {
+    font-size: 1.2rem;
+}
+
+/* Footer logo */
+.footer-logo .logo-text-container {
+    margin-bottom: 1rem;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.footer-logo .logo-text-main {
+    font-size: 1.5rem;
+}
+
+/* Hover effects */
+.nav-logo:hover .logo-swoosh {
+    transform: scale(1.1) rotate(5deg);
+}
+
+.nav-logo:hover .logo-text-main {
+    color: #ffd700;
+}
+
+/* Scrolled navigation */
+.nav.scrolled .logo-text-main {
+    color: #ffd700;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .nav-logo .logo-swoosh {
+        width: 35px;
+        height: 35px;
+    }
+
+    .nav-logo .logo-text-main {
+        font-size: 1rem;
+    }
+
+    .footer-logo .logo-swoosh {
+        width: 45px;
+        height: 45px;
+    }
+
+    .footer-logo .logo-text-main {
+        font-size: 1.3rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo-text-tech {
+        display: block;
+    }
+}
